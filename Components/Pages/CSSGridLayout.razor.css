@@ -1,0 +1,10 @@
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 120px 10% 200px);
+    grid-template-rows: 100px 100px 100px;
+    grid-gap: 20px;
+}
+
+.item{
+    background-color: lightcoral;
+}

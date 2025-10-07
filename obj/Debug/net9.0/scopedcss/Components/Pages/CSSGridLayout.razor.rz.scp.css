@@ -1,0 +1,10 @@
+.grid[b-79nvi0a34b] {
+    display: grid;
+    grid-template-columns: repeat(2, 120px 10% 200px);
+    grid-template-rows: 100px 100px 100px;
+    grid-gap: 20px;
+}
+
+.item[b-79nvi0a34b]{
+    background-color: lightcoral;
+}

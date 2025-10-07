@@ -1,0 +1,81 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = LayoutTemplates
+build_property.RootNamespace = LayoutTemplates
+build_property.ProjectDir = /Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9BcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/NewspaperLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9OZXdzcGFwZXJMYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/ThreeColumnLayoutHeader.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9UaHJlZUNvbHVtbkxheW91dEhlYWRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/Weather.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9XZWF0aGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9Sb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9fSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-bqe4jwgnih
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9MYXlvdXQvTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-o8wzb9s5hs
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/CSSGridLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9DU1NHcmlkTGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-79nvi0a34b
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Ib21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-ev6jv06gjk
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/LayoutExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9MYXlvdXRFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-ny2erxbe00
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/MobileFirstLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Nb2JpbGVGaXJzdExheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-l5fxxdhlzq
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/ThreeColumnLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9UaHJlZUNvbHVtbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-4lsei102zy
+
+[/Users/alexbiddle/RiderProjects/LayoutTemplates/LayoutTemplates/Components/Pages/ThreeColumnLayoutHeaderImageFooter.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9UaHJlZUNvbHVtbkxheW91dEhlYWRlckltYWdlRm9vdGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-zis2m33itb
